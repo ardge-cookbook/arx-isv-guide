@@ -11,7 +11,7 @@ ISV（独立系ソフトウェアベンダー）が ARX OS アプリを開発・
 | バージョン | ファイル |
 |---|---|
 | 最新版 | [Releases › Latest](https://github.com/ardge-cookbook/arx-isv-guide/releases/latest) |
-| v0.6.7 | [arx-isv-guide-v0.6.7.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.6.7/arx-isv-guide-v0.6.7.zip) |
+| v0.7.0 | [arx-isv-guide-v0.7.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.7.0/arx-isv-guide-v0.7.0.zip) |
 
 同じリリースに添付された `SHA256SUMS.txt` で、ファイルが完全かどうかを確認できます。
 
@@ -26,6 +26,7 @@ sha256sum -c SHA256SUMS.txt
 | `apps/` | 実行できる最小サンプル、リファレンスアプリ、サードパーティアプリの移植例 |
 | `docs/` | プラットフォームの機能、移植方法、template のフィールドリファレンス |
 | `.claude/skills/` | ARX OS アプリのビルド・検証・操作に使う AI エージェント向け skills |
+| `.agents/skills/` | 同じ skills の Codex 向け版（`AGENTS.md` と合わせて使用） |
 
 解凍したら、まずキット直下の `README.md` を読み、アプリの状況に合った進め方（ゼロから作る、docker-compose から移植する、サードパーティアプリを移植する）を選んでください。キットのドキュメントは繁体字中国語で書かれています。
 
@@ -36,7 +37,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## バージョン
 
-各バージョンの違いは [CHANGELOG](CHANGELOG.md) を参照してください。開発ガイドで提供されている v0.6.4（`arx-isv-skills-v0.6.4.zip`）は skills のみです。このリポジトリでは v0.6.7 からキット全体を提供します。
+各バージョンの違いは [CHANGELOG](CHANGELOG.md) を参照してください。開発ガイドで提供されている v0.6.4（`arx-isv-skills-v0.6.4.zip`）は skills のみです。このリポジトリではキット全体を提供しています。ダウンロードできるのは v0.7.0 のみです。
 
 ## 質問とフィードバック
 
