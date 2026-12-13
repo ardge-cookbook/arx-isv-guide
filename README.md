@@ -11,7 +11,7 @@ A reference kit for ISVs (independent software vendors) who build or port apps f
 | Version | File |
 |---|---|
 | Latest | [Releases › Latest](https://github.com/ardge-cookbook/arx-isv-guide/releases/latest) |
-| v0.6.7 | [arx-isv-guide-v0.6.7.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.6.7/arx-isv-guide-v0.6.7.zip) |
+| v0.7.0 | [arx-isv-guide-v0.7.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.7.0/arx-isv-guide-v0.7.0.zip) |
 
 Verify the download with the `SHA256SUMS.txt` attached to the same release:
 
@@ -26,6 +26,7 @@ sha256sum -c SHA256SUMS.txt
 | `apps/` | Runnable minimal examples, reference apps, and third-party app porting examples |
 | `docs/` | Platform capabilities, porting approaches, and template field reference |
 | `.claude/skills/` | AI agent skills for building, validating, and operating ARX OS apps |
+| `.agents/skills/` | The same skills, for Codex (read with `AGENTS.md`) |
 
 After unzipping, start with the kit's top-level `README.md`, then pick a path that matches your app (start from scratch, port from docker-compose, or port a third-party app). The kit's documentation is written in Traditional Chinese.
 
@@ -36,7 +37,7 @@ After unzipping, start with the kit's top-level `README.md`, then pick a path th
 
 ## Versions
 
-See the [CHANGELOG](CHANGELOG.md). v0.6.4 from the Developer Guide (`arx-isv-skills-v0.6.4.zip`) contains the skills only; this repository provides the full kit starting with v0.6.7.
+See the [CHANGELOG](CHANGELOG.md). v0.6.4 from the Developer Guide (`arx-isv-skills-v0.6.4.zip`) contains the skills only; this repository provides the full kit. Only v0.7.0 is available for download.
 
 ## Questions and feedback
 

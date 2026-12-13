@@ -11,7 +11,7 @@
 | 版本 | 檔案 |
 |---|---|
 | 最新版 | [Releases › Latest](https://github.com/ardge-cookbook/arx-isv-guide/releases/latest) |
-| v0.6.7 | [arx-isv-guide-v0.6.7.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.6.7/arx-isv-guide-v0.6.7.zip) |
+| v0.7.0 | [arx-isv-guide-v0.7.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.7.0/arx-isv-guide-v0.7.0.zip) |
 
 下載後可用同一個 release 附的 `SHA256SUMS.txt` 確認檔案完整：
 
@@ -26,6 +26,7 @@ sha256sum -c SHA256SUMS.txt
 | `apps/` | 可執行的最小範例、reference app 與第三方 app 移植範例 |
 | `docs/` | 平台能力、移植方式與 template 欄位參考 |
 | `.claude/skills/` | 建置、驗證與操作 ARX OS app 的 AI agent skills |
+| `.agents/skills/` | 同一套 skills，給 Codex 用（搭配 `AGENTS.md`） |
 
 解壓縮後，先讀套件根目錄的 `README.md`，再依 app 的現況選擇上手路徑（從零開始、從 docker-compose 移植、移植第三方 app）。
 
@@ -36,7 +37,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## 版本
 
-各版差異見 [CHANGELOG](CHANGELOG.md)。開發指南提供的 v0.6.4（`arx-isv-skills-v0.6.4.zip`）只含 skills；本 repo 從 v0.6.7 起提供完整套件。
+各版差異見 [CHANGELOG](CHANGELOG.md)。開發指南提供的 v0.6.4（`arx-isv-skills-v0.6.4.zip`）只含 skills；本 repo 提供完整套件，目前只提供 v0.7.0 下載。
 
 ## 問題與回饋
 
