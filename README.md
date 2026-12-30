@@ -11,6 +11,7 @@ A reference kit for ISVs (independent software vendors) who build or port apps f
 | Version | File |
 |---|---|
 | Latest | [Releases › Latest](https://github.com/ardge-cookbook/arx-isv-guide/releases/latest) |
+| v0.8.1 | [arx-isv-guide-v0.8.1.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.8.1/arx-isv-guide-v0.8.1.zip) |
 | v0.8.0 | [arx-isv-guide-v0.8.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.8.0/arx-isv-guide-v0.8.0.zip) |
 | v0.7.0 | [arx-isv-guide-v0.7.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.7.0/arx-isv-guide-v0.7.0.zip) |
 
@@ -38,7 +39,7 @@ After unzipping, start with the kit's top-level `README.md`, then pick a path th
 
 ## Versions
 
-See the [CHANGELOG](CHANGELOG.md). v0.6.4 from the Developer Guide (`arx-isv-skills-v0.6.4.zip`) contains the skills only; this repository provides the full kit. Use v0.8.0 for new work. v0.7.0 is still available for download.
+See the [CHANGELOG](CHANGELOG.md). v0.6.4 from the Developer Guide (`arx-isv-skills-v0.6.4.zip`) contains the skills only; this repository provides the full kit. Use v0.8.1 for new work. v0.8.0 and v0.7.0 are still available for download.
 
 ## Questions and feedback
 

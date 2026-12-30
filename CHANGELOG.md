@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.8.1 — 2026-12-30
+
+`arx-isv-guide-v0.8.1.zip`: `apps/`, `docs/`, `.claude/skills/`, and `.agents/skills/`.
+
+- The check tools now say which Python they need before they create or download anything, and print the command to run with another version.
+- `make validate-templates` and `make check-chart` take Python 3.10 to 3.14. `make lint` and `make test`, used to maintain the examples, take 3.10 to 3.13. We recommend 3.12.
+- `make validate-templates` and `make check-chart` no longer install the example apps' packages.
+- Switching to another Python, or an install that failed halfway, now rebuilds the virtual environment.
+- A `TEMPLATES_DIR` path with spaces is no longer split. Before, the check could read another folder and report success.
+- The `arx-isv-check` and `arx-isv-package` skills state the Python versions.
+
+Tested on Linux arm64. On macOS (Apple Silicon), only `make validate-templates` was tested: it runs with 3.10, 3.12, and 3.14, and stops with 3.9. Windows (WSL2) and Intel computers were not tested.
+
+If you are updating from v0.8.0:
+
+- Python 3.9 is no longer accepted. If your `python3` is 3.9, install 3.12 and add `PYTHON=python3.12` to your `make` commands.
+- `make lint` and `make test` now use `.venv-dev`. `.venv` holds only the check tools.
+- `make VENV=...` no longer changes where the virtual environment is created.
+
 ## v0.8.0 — 2026-12-30
 
 `arx-isv-guide-v0.8.0.zip`: `apps/`, `docs/`, `.claude/skills/`, and `.agents/skills/`.
@@ -33,7 +52,7 @@ Repackaged on 2026-12-13 with some screenshot values masked and links that point
 
 ## v0.6.7 — 2026-11-15
 
-No longer available for download. Use v0.8.0.
+No longer available for download. Use v0.8.1.
 
 First public release of the full kit (`arx-isv-guide-v0.6.7.zip`): `apps/`, `docs/`, and `.claude/skills/`.
 
