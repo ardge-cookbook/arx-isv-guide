@@ -11,6 +11,7 @@
 | 版本 | 檔案 |
 |---|---|
 | 最新版 | [Releases › Latest](https://github.com/ardge-cookbook/arx-isv-guide/releases/latest) |
+| v0.8.1 | [arx-isv-guide-v0.8.1.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.8.1/arx-isv-guide-v0.8.1.zip) |
 | v0.8.0 | [arx-isv-guide-v0.8.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.8.0/arx-isv-guide-v0.8.0.zip) |
 | v0.7.0 | [arx-isv-guide-v0.7.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.7.0/arx-isv-guide-v0.7.0.zip) |
 
@@ -38,7 +39,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## 版本
 
-各版差異見 [CHANGELOG](CHANGELOG.md)。開發指南提供的 v0.6.4（`arx-isv-skills-v0.6.4.zip`）只含 skills；本 repo 提供完整套件。新的工作請用 v0.8.0；v0.7.0 仍可下載。
+各版差異見 [CHANGELOG](CHANGELOG.md)。開發指南提供的 v0.6.4（`arx-isv-skills-v0.6.4.zip`）只含 skills；本 repo 提供完整套件。新的工作請用 v0.8.1；v0.8.0 與 v0.7.0 仍可下載。
 
 ## 問題與回饋
 
