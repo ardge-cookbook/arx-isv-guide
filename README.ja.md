@@ -11,6 +11,7 @@ ISV（独立系ソフトウェアベンダー）が ARX OS アプリを開発・
 | バージョン | ファイル |
 |---|---|
 | 最新版 | [Releases › Latest](https://github.com/ardge-cookbook/arx-isv-guide/releases/latest) |
+| v0.8.0 | [arx-isv-guide-v0.8.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.8.0/arx-isv-guide-v0.8.0.zip) |
 | v0.7.0 | [arx-isv-guide-v0.7.0.zip](https://github.com/ardge-cookbook/arx-isv-guide/releases/download/v0.7.0/arx-isv-guide-v0.7.0.zip) |
 
 同じリリースに添付された `SHA256SUMS.txt` で、ファイルが完全かどうかを確認できます。
@@ -37,7 +38,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## バージョン
 
-各バージョンの違いは [CHANGELOG](CHANGELOG.md) を参照してください。開発ガイドで提供されている v0.6.4（`arx-isv-skills-v0.6.4.zip`）は skills のみです。このリポジトリではキット全体を提供しています。ダウンロードできるのは v0.7.0 のみです。
+各バージョンの違いは [CHANGELOG](CHANGELOG.md) を参照してください。開発ガイドで提供されている v0.6.4（`arx-isv-skills-v0.6.4.zip`）は skills のみです。このリポジトリではキット全体を提供しています。新しく始める場合は v0.8.0 を使ってください。v0.7.0 も引き続きダウンロードできます。
 
 ## 質問とフィードバック
 

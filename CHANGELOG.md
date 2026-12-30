@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.8.0 — 2026-12-30
+
+`arx-isv-guide-v0.8.0.zip`: `apps/`, `docs/`, `.claude/skills/`, and `.agents/skills/`.
+
+- Three skills, one for each stage. Each one stops and waits for you to confirm: `arx-isv-check` reads your project and lists what is missing, `arx-isv-package` builds and validates on your computer, and `arx-isv-publish` publishes and confirms that everything downloads without signing in.
+- Publish to any public OCI registry, not only ghcr.io.
+- `publish.sh` never overwrites a published version. It stops if the version exists, or if it cannot tell.
+- `make check-chart` finds settings in your chart that ARX OS would refuse.
+- New guide for installing, testing, and updating your app: `docs/install-and-verify.md`.
+- GPU apps: the kit now uses a ResourceClaimTemplate. `nvidia.com/gpu` no longer works on ARX OS 1.0.0 or later.
+
+Known limit: the ComfyUI example (`apps/comfyui`) still uses `nvidia.com/gpu`. Do not copy its GPU settings.
+
+If you are updating from v0.7.0:
+
+- `arx-isv-ghcr-release` is now part of `arx-isv-publish`. Use the new name in your prompts, and delete any `arx-isv-ghcr-release` folder you copied into your project.
+- `ghcr-release.sh` is now `.claude/skills/arx-isv-publish/references/publish.sh`. The `login`, `image`, `chart`, and `check` commands, `--owner`, and `GHCR_TOKEN` still work.
+- `arx-isv-porting` still works. It now points to the three new skills.
+
 ## v0.7.0 — 2026-12-04
 
 `arx-isv-guide-v0.7.0.zip`: `apps/`, `docs/`, `.claude/skills/`, and `.agents/skills/`.
@@ -14,7 +33,7 @@ Repackaged on 2026-12-13 with some screenshot values masked and links that point
 
 ## v0.6.7 — 2026-11-15
 
-No longer available for download. Use v0.7.0.
+No longer available for download. Use v0.8.0.
 
 First public release of the full kit (`arx-isv-guide-v0.6.7.zip`): `apps/`, `docs/`, and `.claude/skills/`.
 
